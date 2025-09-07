@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>DappToken Crowdsale</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" />
+</head>
+
+<body class="container">
+    <h1 class="page-header">DappToken Crowdsale</h1>
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Buy Tokens</div>
+        <div class="panel-body">
+            <form id="buy-form" class="form-inline">
+                <div class="form-group">
+                    <label>Amount</label>
+                    <input id="amount" class="form-control" type="number" min="1" value="100" />
+                </div>
+                <button class="btn btn-primary" type="submit">Buy</button>
+            </form>
+            <p id="price"></p>
+            <p id="sold"></p>
+            <p id="account"></p>
+            <div id="txhash"></div>
+        </div>
+    </div>
+
+    <!-- thay 2 dòng local bằng CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@truffle/contract@4.0.31/dist/truffle-contract.min.js"></script>
+    <script src="js/app.js"></script>
+
+    <!-- <script src="app.js"></script> -->
+</body>
+
+</html>
